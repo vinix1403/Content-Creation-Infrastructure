@@ -1,0 +1,28 @@
+# مخرجات العمل: لا تُرفع إلى المستودع
+outputs/
+clean/
+models/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.mkv
+*.srt
+*.txt
+
+# لكن ملفات المشروع النصية تبقى
+!requirements.txt
+!README.md
+!*/README.md
+!Scripts/prompts_script_writing.md
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# لا تُضف أي مفاتيح أو رموز هنا. المستودع لا يحتوي أسرارًا.
