@@ -1,0 +1,10 @@
+# مكتبات القوالب في هذا المجلد. ثبّتها بأمر واحد:
+#   pip install -r requirements.txt
+#
+# FFmpeg ليس مكتبة Python، ويجب تثبيته بشكل منفصل. راجع README الرئيسي.
+
+faster-whisper   # transcribe_whisper.py
+moviepy          # slideshow_moviepy.py
+rembg            # remove_background_rembg.py
+pillow           # remove_background_rembg.py
+piper-tts        # tts_piper.sh
